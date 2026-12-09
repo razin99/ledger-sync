@@ -1,6 +1,8 @@
 FROM python:3.15-alpine AS builder
 COPY --from=ghcr.io/astral-sh/uv:0.11.6 /uv /uvx /bin/
 
+RUN apk add --no-cache build-base musl-dev
+
 # Use the system Python across both stages
 ENV UV_PYTHON_DOWNLOADS=0
 
