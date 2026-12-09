@@ -1,9 +1,9 @@
 [project]
 name = "ledger-sync"
-version = "1.1.0"
+version = "1.2.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "beautifulsoup4>=4.14.3",
     "niquests>=3.18.6",
